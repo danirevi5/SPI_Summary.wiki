@@ -12,14 +12,14 @@ Here we will host all the information we obtain of the stars in the different sa
 <body>  
 <table id="alter">  
 <tr><th>Sample 1</th><th>Sample 2</th><th>Proxima</th></tr>  
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo</a></td><td>GJ 486</td><td>Proxima</td></tr>  
-<tr><td>GJ 450</td><td>GJ 806</td><td> </td></tr>  
-<tr><td>GJ 1151</td><td>G 264-12</td><td> </td></tr>  
-<tr><td>GJ 625</td><td>GJ 393</td><td> </td></tr>  
-<tr><td>LP 169-022</td><td>GJ 876</td><td> </td></tr>  
-<tr><td>LP 212-062</td><td> </td><td> </td></tr>  
-<tr><td>WX UMa</td><td> </td><td> </td></tr>  
-<tr><td>YZ CMi</td><td> </td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-489">GJ 489</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Proxima">Proxima</a></td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-450">GJ 450</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-806">GJ 806</a></td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1151">GJ 1151</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/G-264-12">G 264-12</a></td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-625">GJ 625</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-393">GJ 393</a></td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-169-022">LP 169-022</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-876">GJ 876</a></td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-212-062">LP 212-062</a></td><td> </td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/WX-UMa">AWX UMa</a></td><td> </td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/YZ-CMi">YZ CMi</a></td><td> </td><td> </td></tr>  
 </table>   
 </body>
 </html>  
