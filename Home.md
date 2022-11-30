@@ -18,7 +18,7 @@ Here we will host all the information we obtain of the stars in the different sa
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-625">GJ 625</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-393">GJ 393</a></td><td> </td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-169-022">LP 169-022</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-876">GJ 876</a></td><td> </td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-212-062">LP 212-062</a></td><td> </td><td> </td></tr>  
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/WX-UMa">AWX UMa</a></td><td> </td><td> </td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/WX-UMa">WX UMa</a></td><td> </td><td> </td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/YZ-CMi">YZ CMi</a></td><td> </td><td> </td></tr>  
 </table>   
 </body>
