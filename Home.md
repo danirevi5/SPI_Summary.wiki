@@ -1,9 +1,2 @@
 Welcome to the SPI_Summary wiki!
-<ul>
-  <li>Top level page
-    <ul>
-      <li>[Sub-page](https://github.com/danirevi5/SPI_Summary/wiki)e</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+Here we will host all the information we obtain of the stars in the different samples. The idea is to have a wiki page for each one.
