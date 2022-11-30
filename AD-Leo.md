@@ -13,8 +13,8 @@
      width="400" 
      height="500" />
 <img src="https://user-images.githubusercontent.com/101326944/204815563-19f1ce9b-47ce-44f3-8e86-b95179e17f18.png" 
-     width="724" 
-     height="400" />
+     width="654" 
+     height="350" />
 
 
 
