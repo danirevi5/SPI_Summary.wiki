@@ -1,5 +1,151 @@
 <body>
-<h1>Stellar parameters</h1>
+
+<h2>Parameters</h2>
+
+
+
+<table>
+<tbody>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;Parameter</td>
+<td style="height: 23px;">&nbsp;Value</td>
+<td style="height: 23px;">Ref.</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;</td>
+<td style="height: 23px;">Identifiers</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;BD</td>
+<td style="height: 23px;">&nbsp;+20 2465</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;Ci</td>
+<td style="height: 23px;">&nbsp;18 1244</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;GJ</td>
+<td style="height: 23px;">&nbsp;388</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;Karmn</td>
+<td style="height: 23px;">&nbsp;J10196+198</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+
+<td colspan="3";>Photometry</td>
+
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;G (mag)</td>
+<td style="height: 23px;">&nbsp;8.2041 +- 0.0015</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">&nbsp;J (mag)</td>
+<td style="height: 23px;">&nbsp;5.449 +- 0.027</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">B (mag)</td>
+<td style="height: 23px;">10.82 +- 0.01</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">V (mag)</td>
+<td style="height: 23px;">9.52 +- 0.001</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+
+<td style="height: 23px;"; colspan="3";>Photospheric parameters</td>
+
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Sp.Type</td>
+<td style="height: 23px;">M3.0V</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Teff(K)</td>
+<td style="height: 23px;">3477 +- 23</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">log g (cgs)</td>
+<td style="height: 23px;">5.12 +- 0.12</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">[Fe/H] (dex)</td>
+<td style="height: 23px;">-0.19 +- 0.12</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+
+<td style="height: 23px;" ; colspan="3";>Activity</td>
+
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">log R'HK</td>
+<td style="height: 23px;">-4.33 +- 0.01</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">v sini (km s-1)</td>
+<td style="height: 23px;">2.4 +-1.5</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Prot (d)</td>
+<td style="height: 23px;">2.227 +- 0.001</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">pEW(Halpha) (Ams.)</td>
+<td style="height: 23px;">-3.73 +- 0.41</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">log Lx/Lbol</td>
+<td style="height: 23px;">-3.3</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+
+<td style="height: 23px;"; colspan="3";>Physical Parameters</td>
+
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Lstar (10-5 Lsun)</td>
+<td style="height: 23px;">2359 +- 11</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Rstar (Rsun)</td>
+<td style="height: 23px;">0.4233 +- 0.0057</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Mstar (Msun)</td>
+<td style="height: 23px;">0.423 +- 0.012</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">i (deg)</td>
+<td style="height: 23px;">12.9 +- 8.3</td>
+<td style="height: 23px;">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<!-- DivTable.com -->
+<p>&nbsp;</p>
+	
 
 </head>
 <h2> Cycle </h2>
@@ -10,35 +156,30 @@
 
 <table>
   <tr>
- 
 <td><a href="https://user-images.githubusercontent.com/101326944/204815697-6ca73138-20fa-4dbb-b3f1-c6b688e12694.png"><img src="https://user-images.githubusercontent.com/101326944/204815697-6ca73138-20fa-4dbb-b3f1-c6b688e12694.png"></a></td>
 <td><a href="https://user-images.githubusercontent.com/101326944/204815563-19f1ce9b-47ce-44f3-8e86-b95179e17f18.png"><img src="https://user-images.githubusercontent.com/101326944/204815563-19f1ce9b-47ce-44f3-8e86-b95179e17f18.png"></a></td>
-
  </tr> 
 </table> 
 
 
+<h2>Photometry</h2>
+
+<table>
+<tr>
+<th> TESS S45 + S48 </th>
+<th> TESS S45</th>
+<th> TESS S48</th>
+</tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205047459-6f8ee035-539e-40aa-b962-274d2d277e87.png"><img src="https://user-images.githubusercontent.com/101326944/205047459-6f8ee035-539e-40aa-b962-274d2d277e87.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205048275-d1f4cb4f-7392-4cc4-8215-d553836d3667.png"><img src="https://user-images.githubusercontent.com/101326944/205048275-d1f4cb4f-7392-4cc4-8215-d553836d3667.png"></a> </td>
+<td> <a https://user-images.githubusercontent.com/101326944/205048449-35fdf4be-8791-40a4-b9f3-d63df5490f08.png"><img src="https://user-images.githubusercontent.com/101326944/205048449-35fdf4be-8791-40a4-b9f3-d63df5490f08.png"></a> </td>
+</tr>
+<tr>
+<td> 22 </td>
+<td> 65 </td>
+<td> 7 </td>
+</tr>
+</table>
 
 
-
-<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% -->
-
-<h2>Guaranteed Time Observations (GTO)</h2>
-<br>
-
-<p>
-<ul>
-<li> <b>Before</b> observations (<i>pre</i>):
-	<ul>
-	<li> <a href="[./carmencita.104.csv](view-source:https://carmenes.caha.es/int/gto/carmencita.104.csv)" target="_blank"><b>Carmencita 
-	104</b></a> (<a href="[./carmencita.readme.txt](view-source:https://carmenes.caha.es/int/gto/carmencita.readme.txt)" 
-	target="_blank">readme</a>, <a href="[./carmencita.log.txt](view-source:https://carmenes.caha.es/int/gto/carmencita.log.txt)" 
-	target="_blank">log</a>) 
-	<li> <a href="[./300/index.html](view-source:https://carmenes.caha.es/int/gto/300/index.html)" target="_blank">300+ stars</a> 
-	<li> <a href="[http://www.astro.physik.uni-goettingen.de/~zechmeister/carmenes/carmencita_query.htm](view-source:http://www.astro.physik.uni-goettingen.de/~zechmeister/carmenes/carmencita_query.htm)" target="_blank">Quick Carmencita query</a> 
-	<li> <a href="[http://www.caha.es/schedule](view-source:http://www.caha.es/schedule)" 	
-		target="_blank">Telescope schedule and timeline</a> 	
-	<li> <a href="[https://carmenes-etc.lsw.uni-heidelberg.de/](view-source:https://carmenes-etc.lsw.uni-heidelberg.de/)" 	
-		target="_blank">Exposure time calculator</a> 	
-	</ul>
-	
