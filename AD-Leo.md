@@ -193,14 +193,25 @@
 
 <table>
 <tr>
-<th> CARMENES Dianna 1+2 </th>
-<th> CARMENES Dianna 1</th>
-<th> CARMENES Dianna 2</th>
+<th> CARMENES vis Dianna 1+2 </th>
+<th> CARMENES vis Dianna 1</th>
+<th> CARMENES vis Dianna 2</th>
 </tr>
 <tr>
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"><img src="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"></a> </td>
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"><img src="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"></a> </td>
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051847-884b51fb-fd7f-4857-b4f1-1d22296e9c81.png"><img src="https://user-images.githubusercontent.com/101326944/205051847-884b51fb-fd7f-4857-b4f1-1d22296e9c81.png"></a> </td>
+</tr>
+
+<tr>
+<th> CARMENES NIR Dianna 1+2 </th>
+<th> CARMENES NIR Dianna 1</th>
+<th> CARMENES NIR Dianna 2</th>
+</tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205067962-294cb4c6-4835-4349-b569-742a99543f4f.png"><img src="https://user-images.githubusercontent.com/101326944/205067962-294cb4c6-4835-4349-b569-742a99543f4f.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205067957-a2cda5f1-d52d-4ccf-91eb-cd2d425848b1.png"><img src="https://user-images.githubusercontent.com/101326944/205067957-a2cda5f1-d52d-4ccf-91eb-cd2d425848b1.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205067964-eaea083e-1991-4f79-9229-71ee8b2f6fe0.png"><img src="https://user-images.githubusercontent.com/101326944/205067964-eaea083e-1991-4f79-9229-71ee8b2f6fe0.png"></a> </td>
 </tr>
 
 <tr>
@@ -228,4 +239,19 @@
 <tr>
 </table>
 
+
+
 <h3> HARPS </h3>
+
+<table>
+<tr>
+<th> HARPS HT1+HT2 (Diana) </th>
+<th> HARPS RedDots</th>
+<th> HARPS Diana + RedDots</th>
+</tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205063258-df4f89d6-8c4b-44f7-bd68-ab3a91f346d5.png"><img src="https://user-images.githubusercontent.com/101326944/205063258-df4f89d6-8c4b-44f7-bd68-ab3a91f346d5.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205063263-e792c540-5efa-4977-baa2-aba249b61be1.png"><img src="https://user-images.githubusercontent.com/101326944/205063263-e792c540-5efa-4977-baa2-aba249b61be1.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205065627-fc7006a0-6a30-4ef2-bd3e-b0801a519965.png"><img src="https://user-images.githubusercontent.com/101326944/205065627-fc7006a0-6a30-4ef2-bd3e-b0801a519965.png"></a> </td>
+</tr>
+
