@@ -176,6 +176,31 @@
 <td> <a https://user-images.githubusercontent.com/101326944/205048449-35fdf4be-8791-40a4-b9f3-d63df5490f08.png"><img src="https://user-images.githubusercontent.com/101326944/205048449-35fdf4be-8791-40a4-b9f3-d63df5490f08.png"></a> </td>
 </tr>
 <tr>
+<th> CARMENES Dianna 1+2 </th>
+<th> CARMENE Dianna 1</th>
+<th> CARMENE Dianna 2</th>
+</tr>
+<tr>
+<td> 22 </td>
+<td> 65 </td>
+<td> 7 </td>
+</tr>
+</table>
+
+<h2>Radial Velocity</h2>
+
+<table>
+<tr>
+<th> CARMENES Dianna 1+2 </th>
+<th> CARMENE Dianna 1</th>
+<th> CARMENE Dianna 2</th>
+</tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"><img src="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"><img src="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205051555-65ddfc22-a21d-4cf7-ac9a-e83a6329a5b3.png"><img src="https://user-images.githubusercontent.com/101326944/205051555-65ddfc22-a21d-4cf7-ac9a-e83a6329a5b3.png"></a> </td>
+</tr>
+<tr>
 <td> 22 </td>
 <td> 65 </td>
 <td> 7 </td>
