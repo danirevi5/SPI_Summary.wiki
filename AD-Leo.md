@@ -8,10 +8,12 @@
 <br>
 <br>
 
-<img src="[[source]](https://user-images.githubusercontent.com/101326944/204815697-6ca73138-20fa-4dbb-b3f1-c6b688e12694.png)" width="49%" style="display:inline;">
-<div style="display:inline;width:5px;"></div>
-<img src="[[source]](https://user-images.githubusercontent.com/101326944/204815563-19f1ce9b-47ce-44f3-8e86-b95179e17f18.png)" width="49%" style="display:inline;">
-
+<table> 
+ <tr> 
+  <td><img src="https://user-images.githubusercontent.com/101326944/204815697-6ca73138-20fa-4dbb-b3f1-c6b688e12694.png"></td> 
+  <td><img src="https://user-images.githubusercontent.com/101326944/204815563-19f1ce9b-47ce-44f3-8e86-b95179e17f18.png"></td> 
+ </tr> 
+</table> 
 
 <img src="https://user-images.githubusercontent.com/101326944/204815697-6ca73138-20fa-4dbb-b3f1-c6b688e12694.png" 
      width="400" 
