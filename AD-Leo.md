@@ -192,8 +192,8 @@
 <table>
 <tr>
 <th> CARMENES Dianna 1+2 </th>
-<th> CARMENE Dianna 1</th>
-<th> CARMENE Dianna 2</th>
+<th> CARMENES Dianna 1</th>
+<th> CARMENES Dianna 2</th>
 </tr>
 <tr>
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"><img src="https://user-images.githubusercontent.com/101326944/205051377-3203e5b5-4a02-4d3c-8fd0-c75025db15b1.png"></a> </td>
