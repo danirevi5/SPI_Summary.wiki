@@ -189,6 +189,8 @@
 
 <h2>Radial Velocity</h2>
 
+<h3> CARMENES </h3>
+
 <table>
 <tr>
 <th> CARMENES Dianna 1+2 </th>
@@ -200,10 +202,30 @@
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"><img src="https://user-images.githubusercontent.com/101326944/205051551-edfc8673-097f-4dee-bd34-8ed9202d0fa4.png"></a> </td>
 <td> <a href="https://user-images.githubusercontent.com/101326944/205051847-884b51fb-fd7f-4857-b4f1-1d22296e9c81.png"><img src="https://user-images.githubusercontent.com/101326944/205051847-884b51fb-fd7f-4857-b4f1-1d22296e9c81.png"></a> </td>
 </tr>
+
 <tr>
-<td> 22 </td>
-<td> 65 </td>
-<td> 7 </td>
+<th> CARMENES Latest Vis </th>
+<th> CARMENES Latest NIR</th>
+<th> </th>
 </tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205056896-3992fa10-f743-4d18-95c9-ce63c04b6016.png"><img src="https://user-images.githubusercontent.com/101326944/205056896-3992fa10-f743-4d18-95c9-ce63c04b6016.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205056893-f52fd79d-47ad-49e1-817c-248e4deebf7a.png"><img src="https://user-images.githubusercontent.com/101326944/205056893-f52fd79d-47ad-49e1-817c-248e4deebf7a.png"></a> </td>
+<td>  </td>
+</tr>
+<tr>
+
+<tr>
+<th> CARMENES all Vis </th>
+<th> CARMENES all NIR</th>
+<th> </th>
+</tr>
+<tr>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205060203-1e9ac72c-f7c5-44a5-819a-3ec00c12330a.png"><img src="https://user-images.githubusercontent.com/101326944/205060203-1e9ac72c-f7c5-44a5-819a-3ec00c12330a.png"></a> </td>
+<td> <a href="https://user-images.githubusercontent.com/101326944/205060194-75f408d3-c004-4e4e-98d9-27a18c801512.png"><img src="https://user-images.githubusercontent.com/101326944/205060194-75f408d3-c004-4e4e-98d9-27a18c801512.png"></a> </td>
+<td>  </td>
+</tr>
+<tr>
 </table>
 
+<h3> HARPS </h3>
