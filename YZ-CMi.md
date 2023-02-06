@@ -1,5 +1,10 @@
 <body>
 
+## Summary
+* Two TESS sectors both showing the same Prto. In the S07 it looks like the spot configuration is dominated by a main group/spot while in the S34 the spot pattern might be more complex.
+* There are ASAS observations but they only cover what looks like half of a 4553d cycle. There is a paper (https://arxiv.org/pdf/1902.00493.pdf) claiming a 27.5 y period, but I don't clearly see the analysis they carry out since they mix many observations from different instruments...
+
+
 <h2>Parameters</h2>
 
 
