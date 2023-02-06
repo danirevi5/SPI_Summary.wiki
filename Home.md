@@ -11,7 +11,7 @@ Here we will host all the information we obtain of the stars in the different sa
 </head>
 <body>  
 <table id="alter">  
-<tr><th>Sample 1</th><th>Sample 2</th><th>Proxima</th></tr>  
+<tr><th>LOFAR detections</th><th>CARMENES stars with planet <br> being observed in radio</th><th>Proxima</th></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-489">GJ 489</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Proxima">Proxima</a></td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-450">GJ 450</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-806">GJ 806</a></td><td> </td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1151">GJ 1151</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/G-264-12">G 264-12</a></td><td> </td></tr>  
