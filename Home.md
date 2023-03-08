@@ -26,8 +26,8 @@ Here we will host all the information we obtain of the stars in the different sa
 <table id="alter2">
 <tr><th>Sample 5: <br> Transiting close planets</th></tr>
 <tr><th> a </th></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-A">TOI-3984 A*??</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">TOI-5293 A*??</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-A">(1) TOI-3984 A ??</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">(2) TOI-5293 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1214b">GJ 1214b</a></td></tr>
 <tr><td><a href="">LTT 1445A**</a></td></tr>
 <tr><td><a href="">TOI-1201 b</a></td></tr>
