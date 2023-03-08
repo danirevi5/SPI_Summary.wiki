@@ -1,2 +1,2 @@
-(1) and (2) satisfy all the conditions to be in sample 5 but the distance, that are ~106 pc and ~160 pc. Should we include them? They have big planets ~1 Rj<br>
-Star names ended with a ** means that there is some interesting signal that can potentially come from SPI.
+* (1) and (2) satisfy all the conditions to be in sample 5 but the distance, that are ~106 pc and ~160 pc. Should we include them? They have big planets ~1 Rj<br>
+* Star names ended with a ** means that there is some interesting signal that can potentially come from SPI.
