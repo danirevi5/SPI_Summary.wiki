@@ -37,7 +37,7 @@
   </tr>
   <tr>
     <td class="tg-0lax">Rp/Rs</td>
-    <td class="tg-0lax">-</td>
+    <td class="tg-0lax">0.1075 ± 0.0014</td>
     <td class="tg-0lax"></td>
   </tr>
   <tr>
