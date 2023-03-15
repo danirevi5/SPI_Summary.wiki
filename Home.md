@@ -31,8 +31,8 @@ Here we will host all the information we obtain of the stars in the different sa
 <tr><td><a href="">(3) LTT 1445A**</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1201">TOI-1201 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-146c/_edit">K2-146 c</a></td></tr>
-<tr><td><a href="">TOI-4479 b</a></td></tr>
-<tr><td><a href="">Kepler-445 c</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4479b/">TOI-4479 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Kepler-445-c">Kepler-445 c</a></td></tr>
 <tr><td><a href="">TOI-2406 b</a></td></tr>
 <tr><td><a href="">GJ 3470 b</a></td></tr>
 <tr><td><a href="">TOI-620 b</a></td></tr>
