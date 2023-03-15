@@ -1,5 +1,7 @@
 ## Summary
-* The only paper published: https://iopscience.iop.org/article/10.1088/0004-637X/801/1/18/pdf
+* Few articles about it.
+* Discovery paper: https://iopscience.iop.org/article/10.1088/0004-637X/801/1/18/pdf
+* Other articles about the star or system but nothing interesting: https://iopscience.iop.org/article/10.3847/1538-3881/aa7140/pdf
 * Three transiting planets, only Kepler-445 c satisfies the R>0.2 Rj condition. Kepler-445 b in in an inner orbit and Kepler-445 d in an outer one.
 
 
