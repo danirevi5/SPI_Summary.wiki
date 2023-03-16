@@ -45,5 +45,8 @@ Here we will host all the information we obtain of the stars in the different sa
 <td><a href="">LHS 1140</a></td>
 </table>
    
+![Visibility](https://user-images.githubusercontent.com/101326944/225665866-62bebe48-cfd4-454d-8fd9-9ec3593f0f81.png)
+
+
 </body>
 </html>  
