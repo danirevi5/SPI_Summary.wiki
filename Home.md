@@ -12,7 +12,7 @@ Here we will host all the information we obtain of the stars in the different sa
 <body>  
 <table id="alter">  
 <tr><th>Sample 1: <br> Radio detections</th><th>Sample 2: <br> CARMENES stars with planet <br> being observed in radio</th><th>Sample 3: <br> Proxima</th></th><th>Sample 4: <br> Prot = Porb</th></th></tr>    
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-489">GJ 489</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Proxima">Proxima</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo?</a></td></tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-486">GJ 486</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Proxima">Proxima</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo?</a></td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-450">GJ 450</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-806">GJ 806</a></td><td> </td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">TOI 3884b</a></td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1151">GJ 1151</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/G-264-12">G 264-12</a></td><td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">K2-415</a></td></tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-625">GJ 625</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-393">GJ 393</a></td><td> <td></td> </td> </tr>  
