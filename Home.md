@@ -51,6 +51,7 @@ Here we will host all the information we obtain of the stars in the different sa
 <br>
 <br>
 <br>
+
 ## Plots to show:
 
 ![B-V_plot_withPlanets](https://user-images.githubusercontent.com/101326944/225857402-9ac521ad-b6b5-4c10-9042-a54c26fa12cd.png)
