@@ -47,18 +47,6 @@ Here we will host all the information we obtain of the stars in the different sa
    
 ![Visibility](https://user-images.githubusercontent.com/101326944/225665866-62bebe48-cfd4-454d-8fd9-9ec3593f0f81.png)
 
-<br>
-<br>
-<br>
-<br>
-
-## Plots to show:
-
-![B-V_plot_withPlanets](https://user-images.githubusercontent.com/101326944/225857402-9ac521ad-b6b5-4c10-9042-a54c26fa12cd.png)
-![Prot_vs_logRpHK_with_Boudreaux_Carmencita (copia)](https://user-images.githubusercontent.com/101326944/225857415-d551f743-e8f5-4f73-8c5c-59145182cdc4.png)
-![Captura desde 2023-03-17 10-04-56](https://user-images.githubusercontent.com/101326944/225860428-6449f8de-7f48-4f84-80b3-09707c33c0f9.png)
-![Captura desde 2023-03-17 10-06-59](https://user-images.githubusercontent.com/101326944/225860810-c4d7993a-1568-464a-a026-7379b98e80e8.png)
-
 
 </body>
 </html>  
