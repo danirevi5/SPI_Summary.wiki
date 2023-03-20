@@ -39,7 +39,7 @@ Here we will host all the information we obtain of the stars in the different sa
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b">GJ 436 b (J11421+267)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-25-b">K2-25 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-714-47-b">LP 714-47 b (J04167-120)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5205-b/">TOI-5202 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5205-b/">TOI-5205 b</a></td></tr>
 
 <tr><th> b </th></tr>
 <td><a href="">LHS 1140</a></td>
