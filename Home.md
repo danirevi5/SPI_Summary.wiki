@@ -23,7 +23,7 @@ Here we will host all the information we obtain of the stars in the different sa
 </table>
 
 <table id="alter2">
-<tr><th>Sample 5: <br> Transiting close planets</th></tr>
+<tr><th>Sample 5: <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-A">(1) TOI-3984 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">(2) TOI-5293 A ??</a></td></tr>
