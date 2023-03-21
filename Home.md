@@ -19,7 +19,7 @@ Here we will host all the information we obtain of the stars in the different sa
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-169-022">LP 169-022 <br> (J11195+466)</a></td><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-876">GJ 876 <br> (J22532-142)</a></td> <td></td> <td></td> </tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-212-062">LP 212-062 <br> (J10238+438)</a></td> <td></td> <td></td> <td></td> </tr>  
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/WX-UMa">WX UMa <br> (J11055+435)</a></td> <td></td> <td></td> <td></td </tr>  
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/YZ-CMi">YZ CMi <br> (J07446+035) </a></td> <td></td> <td></td> <td></td> </tr>  
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/YZ-CMi"><del>YZ CMi <br> (J07446+035)</del> </a></td> <td></td> <td></td> <td></td> </tr>  
 </table>
 
 <table id="alter2">
