@@ -47,6 +47,7 @@ Here we will host all the information we obtain of the stars in the different sa
    
 ![Visibility](https://user-images.githubusercontent.com/101326944/225665866-62bebe48-cfd4-454d-8fd9-9ec3593f0f81.png)
 
+![Screenshot 2023-03-21 at 14-52-59 Prsentación 21-03-2023 SPI pdf](https://user-images.githubusercontent.com/101326944/226627279-1895dfe8-a6ee-484f-b993-939e1e6365f2.png)
 
 </body>
 </html>  
