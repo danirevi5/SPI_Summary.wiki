@@ -25,22 +25,22 @@ Here we will host all the information we obtain of the stars in the different sa
 <table id="alter2">
 <tr><th>Sample 5: <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-A">(1) TOI-3984 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">(2) TOI-5293 A ??</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1214b">GJ 1214 b (J17153+049)</a></td></tr>
-<tr><td><a href="">(3) LTT 1445A**</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1201b">TOI-1201 b (J02489-145W)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-146c/">K2-146 c</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4479b/">TOI-4479 b</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Kepler-445-c">Kepler-445 c</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2406-b">TOI-2406 b</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b">GJ 3470 b (J0759+153)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-620-b">TOI-620 b (J09286-121)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b">GJ 436 b (J11421+267)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-25-b">K2-25 b</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-714-47-b">LP 714-47 b (J04167-120)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5205-b/">TOI-5205 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4479b/">TOI-4479 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-A">(1) TOI-3984 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3785-b">TOI-3785 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2406-b">TOI-2406 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1201b">TOI-1201 b (J02489-145W)</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-620-b">TOI-620 b (J09286-121)</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b">GJ 3470 b (J0759+153)</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1214b">GJ 1214 b (J17153+049)</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b">GJ 436 b (J11421+267)</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-146c/">K2-146 c</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-25-b">K2-25 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Kepler-445-c">Kepler-445 c</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-714-47-b">LP 714-47 b (J04167-120)</a></td></tr>
+<tr><td><a href="">(3) LTT 1445A**</a></td></tr>
 
 <tr><th> b </th></tr>
 <td><a href="">LHS 1140</a></td>
