@@ -1,5 +1,9 @@
 Welcome to the SPI_Summary wiki!<br>
-Here we will host all the information we obtain of the stars in the different samples. The idea is to have a wiki page for each one.
+
+## Edits / NEWS
+
+·27/04/2023 New analysis of the activity indices in different epoch for [GJ 436](https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b). Possible modulation appearing and disappearing.
+
 <br>
 <br>
 <br>
