@@ -2,7 +2,9 @@ Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
 
-* 27/04/2023 New analysis of the activity indices in different epoch for [GJ 436](https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b). Possible modulation appearing and disappearing.
+* 27/04/2023 
+  >- New analysis of the activity indices in different epoch for [GJ 436](https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b). Possible modulation appearing and disappearing.
+  >- 7.4 yr cycle. It seems the modulation falls at the minima of the cycle.
 
 <br>
 <br>
