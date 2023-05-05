@@ -2,7 +2,7 @@ Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
 * 05/05/2023
-  >- Added new paper on [GJ 3470](https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b): No evidence of more planets: 
+  >- Added new paper on [GJ 3470](https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b): No evidence of more planets 
 * 02/05/2023
   >- Added TOI-519 to Sample 5. (It wasn't in exoplanet.eu) Transiting Jupiter size planet in a Porb~1d
 
