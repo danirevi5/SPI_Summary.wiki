@@ -29,7 +29,7 @@ Tabla definitiva:
 <table id="alter2">
 <tr><th>Sample 1 <br> Radio detections</th></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/AD-Leo">AD Leo <br> (J10196+198)</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-450">GJ 450 <br> (J11511+352)</a><</td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-450">GJ 450 <br> (J11511+352)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1151">GJ 1151 <br> (J11509+483)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-625">GJ 625 <br> (J16254+543)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-169-022">LP 169-022 <br> (J11195+466)</a></td></tr>
