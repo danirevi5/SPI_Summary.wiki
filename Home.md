@@ -3,7 +3,7 @@ Welcome to the SPI_Summary wiki!<br>
 ## Edits / NEWS
 * 18/05/2923
   >- Added new star/planet to Sample 5: [TOI-3884 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-3884-b). System compatible with Prot=Porb and planet transiting in front of a big polar spot. Quote: "_TOI-3884 is unique in that the feature persists at the same orbital phase in the first half of the transit for at least two years_"
-  >- ¡OJO! In this paper they mention that "_this TOI-3884b planet joins the growing population of misaligned warm-Neptunes (R >4 R⊕), which includes the two M dwarf Neptunes: GJ 3470b and GJ 436b_" **Both (three now) are in our Sample 5**!
+  >- **¡OJO!** In this paper they mention that "_this TOI-3884b planet joins the growing population of misaligned warm-Neptunes (R >4 R⊕), which includes the two M dwarf Neptunes: GJ 3470b and GJ 436b_" **Both (three now) are in our Sample 5**!
 * 05/05/2023
   >- Added new paper on [GJ 3470](https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b): No evidence of more planets 
 * 02/05/2023
