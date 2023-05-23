@@ -1,7 +1,9 @@
 Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
-* 18/05/2923
+* 23/05/2023
+ >- New paper added to GJ 436: An evaporating planet in the wind:stellar wind interactions with the radiatively braked exosphere of GJ 436 b: https://www.aanda.org/articles/aa/pdf/2016/07/aa28362-16.pdf
+* 18/05/2023
   >- Added new star/planet to Sample 5: [TOI-3884 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-3884-b). System compatible with Prot=Porb and planet transiting in front of a big polar spot. Quote: "_TOI-3884 is unique in that the feature persists at the same orbital phase in the first half of the transit for at least two years_"
   >- **¡OJO!** In this paper they mention that "_this TOI-3884b planet joins the growing population of misaligned warm-Neptunes (R >4 R⊕), which includes the two M dwarf Neptunes: GJ 3470b and GJ 436b_" **Both (three now) are in our Sample 5**!
 * 05/05/2023
