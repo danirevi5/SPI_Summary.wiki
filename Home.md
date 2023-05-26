@@ -1,6 +1,8 @@
 Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
+* 26/05/2023
+  >- Included cycle analysis and phase of cycle where SPI tentatively appears in CARMENES and HARPS observations: https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b
 * 23/05/2023
   >- New paper added to GJ 436: An evaporating planet in the wind:stellar wind interactions with the radiatively braked exosphere of GJ 436 b: https://www.aanda.org/articles/aa/pdf/2016/07/aa28362-16.pdf
 * 18/05/2023
