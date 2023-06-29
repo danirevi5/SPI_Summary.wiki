@@ -1,6 +1,8 @@
 Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
+* 29/06/2023
+  >- NEW paper about GJ 436 magnetic field topology in 2016 (Vidotto co-author): https://arxiv.org/pdf/2306.15391.pdf
 * 26/05/2023
   >- Included cycle analysis and phase of cycle where SPI tentatively appears in CARMENES and HARPS observations: https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b
 * 23/05/2023
