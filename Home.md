@@ -1,6 +1,8 @@
 Welcome to the SPI_Summary wiki!<br>
 
 ## Edits / NEWS
+* 17/07/2023
+  >- Three new planets added to Sample 5: TOI-4201 b, TOI-5344 b and TOI-1430 b. One of them (TOI-4201 b) being the most massive around an M dwarf. It is also bigger than Jupiter and really close. Very very interesting and promising for SPI.
 * 29/06/2023
   >- NEW paper about GJ 436 magnetic field topology in 2016 (Vidotto co-author): https://arxiv.org/pdf/2306.15391.pdf
   >- New object in Sample 5: TOI-2084: https://github.com/danirevi5/SPI_Summary/wiki/TOI-2084-b
@@ -74,6 +76,9 @@ Tabla definitiva:
 <table id="alter2">
 <tr><th>Sample 5 <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr> 
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4201-b">TOI-4201 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5344-b">TOI-5344 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1430-b">TOI-1430 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2084-b">TOI-2084 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">(2) TOI-5293 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5205-b/">TOI-5205 b</a></td></tr>
