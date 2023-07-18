@@ -86,6 +86,7 @@ Tabla definitiva:
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1430-b">TOI-1430 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-519-b">TOI-519 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3629-b">TOI-3629 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3714-b">TOI-3714 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2084-b">TOI-2084 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5293-A*">(2) TOI-5293 A ??</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5205-b/">TOI-5205 b</a></td></tr>
