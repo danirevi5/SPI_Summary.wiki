@@ -1,6 +1,9 @@
 Welcome to the SPI_Summary wiki!<br>
 
-## Edits / NEWS
+<details>
+<summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
+* 18/07/2023
+  >- Added other three BIG (~ 1 Rj) new planets from yesterday's paper (The one about TOI-4201 b and TOI-5344 b): TOI 519 b, TOI 3629 b and TOI 3714 b. 
 * 17/07/2023
   >- Three new planets added to Sample 5: TOI-4201 b, TOI-5344 b and TOI-1430 b. One of them (TOI-4201 b) being the most massive around an M dwarf. It is also bigger than Jupiter and really close. Very very interesting and promising for SPI.
 * 29/06/2023
@@ -22,6 +25,7 @@ Welcome to the SPI_Summary wiki!<br>
   >- New analysis of the activity indices in different epoch for [GJ 436](https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b). Possible modulation appearing and disappearing.
   >- 7.4 yr cycle. It seems the modulation falls at the minima of the cycle.
 
+</details>
 
 <br>
 <br>
