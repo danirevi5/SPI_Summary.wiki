@@ -2,6 +2,7 @@ Welcome to the SPI_Summary wiki!<br>
 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
+
 * 18/07/2023
   >- Added other three BIG (~ 1 Rj) new planets from yesterday's paper (The one about TOI-4201 b and TOI-5344 b): TOI 519 b, TOI 3629 b and TOI 3714 b. 
 * 17/07/2023
