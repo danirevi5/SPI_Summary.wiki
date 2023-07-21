@@ -104,10 +104,10 @@ Tabla definitiva:
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/K2-25-b">K2-25 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/Kepler-445-c">Kepler-445 c</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/LP-714-47-b">LP 714-47 b (J04167-120)</a></td></tr>
-<tr><td><a href="">(3) LTT 1445A**</a></td></tr>
+<tr><td><a href=""><del>(3) LTT 1445A**</del></a></td></tr>
 
 <tr><th> b </th></tr>
-<td><a href="">LHS 1140</a></td>
+<td><a href=""><del>LHS 1140</del></a></td>
 </table>
 </td>
 
