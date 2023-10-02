@@ -1,7 +1,6 @@
 ## Summary
 * Only two papers published:
   * Discovery: https://iopscience.iop.org/article/10.3847/1538-3881/ac658b/pdf
-  * Characterization: https://www.aanda.org/articles/aa/pdf/2023/02/aa45129-22.pdf
 
 ## Planet summary
 <table class="tg">
