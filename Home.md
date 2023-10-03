@@ -116,7 +116,9 @@ Tabla definitiva:
 </table>
 
    
-![Visibility](https://user-images.githubusercontent.com/101326944/225665866-62bebe48-cfd4-454d-8fd9-9ec3593f0f81.png)
+![chart_annual_24objects_CalarAlto_2024](https://github.com/danirevi5/SPI_Summary/assets/101326944/8543d058-fa4b-49cd-9d89-f7c61c316f0b)
+Link: https://airmass.org/l/1abf7
+
 
 ![Screenshot 2023-03-21 at 14-52-59 Prsentación 21-03-2023 SPI pdf](https://user-images.githubusercontent.com/101326944/226627279-1895dfe8-a6ee-484f-b993-939e1e6365f2.png)
 
