@@ -2,7 +2,8 @@ Welcome to the SPI_Summary wiki!<br>
 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
-
+* 05/10/2023
+  >- TOI-1430 removed. Patrick noticed it was a K2 star.
 * 18/07/2023
   >- Added other three BIG (~ 1 Rj) new planets from yesterday's paper (The one about TOI-4201 b and TOI-5344 b): TOI 519 b, TOI 3629 b and TOI 3714 b. 
 * 17/07/2023
@@ -84,7 +85,6 @@ Tabla definitiva:
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4680-b">TOI-4680 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4201-b">TOI-4201 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5344-b">TOI-5344 b</a></td></tr>
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1430-b">TOI-1430 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-519-b">TOI-519 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3629-b">TOI-3629 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3714-b">TOI-3714 b</a></td></tr>
