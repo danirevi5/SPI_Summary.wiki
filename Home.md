@@ -1,5 +1,7 @@
 Welcome to the SPI_Summary wiki!<br>
 
+<b><h2>[Meeting minutes](https://github.com/danirevi5/SPI_Summary/wiki/Meeting-minutes)</font></h2></b> 
+
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
 * 05/10/2023
