@@ -5,7 +5,7 @@ Welcome to the SPI_Summary wiki!<br>
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
 * 19/10/2023
-  >- Added new target to S5, TOI 2015 b: https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b
+  >- Added new target to S5, TOI 2015 b: [TOI 2015 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b)
 * 05/10/2023
 
   >- TOI-1430 removed. Patrick noticed it was a K2 star.
