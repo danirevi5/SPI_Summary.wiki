@@ -4,10 +4,6 @@ Welcome to the SPI_Summary wiki!<br>
 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
-
-* 27/10/2023
-  >- Added new target to S5, TOI 5398 b and c: [TOI 5398 b and c](https://github.com/danirevi5/SPI_Summary/wiki/TOI-5398-bc)
-
 * 19/10/2023
   >- Added new target to S5, TOI 2015 b: [TOI 2015 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b)
 
@@ -91,7 +87,6 @@ Tabla definitiva:
 <table id="alter2">
 <tr><th>Sample 5 <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr> 
-<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5398-bc">TOI-5398 bc</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4680-b">TOI-4680 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4201-b">TOI-4201 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5344-b">TOI-5344 b</a></td></tr>
