@@ -4,10 +4,12 @@ Welcome to the SPI_Summary wiki!<br>
 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
+* 27/10/2023
+  >- Added new target to S5, TOI 5398 b and c: [TOI 5398 b and c](https://github.com/danirevi5/SPI_Summary/wiki/TOI-5398-bc)
 * 19/10/2023
   >- Added new target to S5, TOI 2015 b: [TOI 2015 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b)
-* 05/10/2023
 
+* 05/10/2023
   >- TOI-1430 removed. Patrick noticed it was a K2 star.
 * 18/07/2023
   >- Added other three BIG (~ 1 Rj) new planets from yesterday's paper (The one about TOI-4201 b and TOI-5344 b): TOI 519 b, TOI 3629 b and TOI 3714 b. 
