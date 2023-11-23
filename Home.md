@@ -1,7 +1,7 @@
 Welcome to the SPI_Summary wiki!<br>
 
 <b><h2>[Meeting minutes](https://github.com/danirevi5/SPI_Summary/wiki/Meeting-minutes)</font></h2></b> 
-
+<b><h2>[Standard SPI contribution procedure](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure)</font></h2></b> 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
 * 19/10/2023
