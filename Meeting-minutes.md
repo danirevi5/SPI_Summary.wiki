@@ -91,6 +91,7 @@ AGENDA:
 - Deadline for Patrick's and Dani's draft to be included in list
 - Discussion on stacked periodograms
 
+MEETING:
 
 
 
