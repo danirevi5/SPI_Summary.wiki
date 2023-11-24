@@ -80,7 +80,6 @@ PAST ACTION ITEMS:
 * Ignacio: determining Alfvén surface radius.
 
 AGENDA:
-
 - Decide standard procedure for future contributions to SPI section.
   - PRE168 Goffo (TOI-4438 b) URGENT
   - PRE167 Mallorquín URGENT or Published
