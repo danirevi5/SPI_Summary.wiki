@@ -93,6 +93,6 @@ AGENDA:
 
 MEETING:
 
-
+Dai and Von PEdro will ask.
 
 </details>
