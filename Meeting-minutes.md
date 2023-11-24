@@ -27,4 +27,22 @@ Roberto recap the last minutes
   Slow rotators that are active. Why?
 
 - Pedro mentions that our presentations in the IAA group meeting should only last 5 min and go to the point.
+
+</details>
+
+<details>
+<summary><b>24/11/2023</font></b></summary>
+
+- Decide standard procedure for future contributions to SPI section.
+  - PRE168 Goffo (TOI-4438 b) URGENT
+  - PRE167 Mallorquín URGENT or Published
+  - PRE165 Murgas (Wolf 327b) URGENT
+  - PRE164 von Stauffenberg (GJ 581)
+  - PRE162 Sanz-Forcada (TOI-2093 Neptune in HZ)????
+  - PRE143 Pérez-Torres (Search for radio emission from sub-Alfvénic star-planet interaction)
+  -
+
+
+
+
 </details>
