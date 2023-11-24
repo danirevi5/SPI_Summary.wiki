@@ -30,8 +30,56 @@ Roberto recap the last minutes
 
 </details>
 
+***
+
+<details>
+<summary><b>10/11/2023</font></b></summary>
+MINUTES
+
+- Dani shared the agenda for today
+- Ignacio shows his work: SPI and eccentric planets. So far they looked for candidates (transits and RV). Porb <100d, Ecc >0.5, 1 planet. Next step is to estimate the Alfven Radius
+   · NASA and Exoplanet.eu: 21 transit and 6 Rv and 33 trasnits and 12 RV.
+   · Only coherents in both: 14 transit and 3 RV. (Why must they be coherent in both datasets)
+   · Recomend paper from summer: https://arxiv.org/pdf/2309.00324.pdf
+   · Pedro mentions that the magnetic field obtained from spectropolarimetric zeeman dopler images is not the same as the one obtained from the Zeeman broadening (Ansgard) of the lines. ZDI tends to produce smaller values. It tends to cancel out part of the photosferic loops. And Zeeman breadenin is too large.
+   · Paper of Ilin et al.
+   · They will soon have a way of determining Alfven surface radius from values that are easily accesible. If they don't have it they can obtain it trough the Rosby number.
+
+- Patrick shows the figure with Mass vs. logR'HK but with logR'HK/peW'[Halpha], actually log peW'[Halpha]/R'HK, because they do not tend to infinity. He did a plot only for the Halpha active stars and some groups disappear, Plot Lha/LbolR'HK, Mass vs. pEW' Ha/R'HK. Not to much to learn from this plots.
+   · Paper progress: anything new to show. He spent most of the time thinking on using stacked periodograms. One problem regarding GJ 436 is that we only see the signal in one activity indicator there will be nothing in the stacked periiodogram.
+   · Add today's paper on GJ 1151 about reversal.
+
+- LSTperiod website: https://lstperiod.paginas.ufsc.br/ --> Problem with extracting the data (GLS)
+
+- What happens with Barnard's star?! Look to the spectrum and compare with others, and another template for Barnard's with less observation
+
+- DANI couldn update, we keeps his points:
+   ·List from exoplanet.eu or NASA exoplanet archive CARMENEs 382 targets with more than 5 obs.
+   ·GJ 436 synthetic data using the same dates to study the alias.
+   ·Study l1 periodograms
+   ·Put all of GJ436's reasoning in a document
+   ·Alias Finder
+   ·Deeper analysis of WX UMa TESS.
+
+ACTION ITEMS
+
+- Roberto: look Barnard's star spectrum and look what happens with it.
+- Think about how to have some kind of significance on the stacked periodograms. There are no FAP levels. Whom?
+- Ignacio: determining Alfven surface radius
+
+</details>
+
+***
+
 <details>
 <summary><b>24/11/2023</font></b></summary>
+PAST ACTION ITEMS:
+
+* Roberto: look Barnard's star spectrum and look what happens with it.
+* Think about how to have some kind of significance on the stacked periodograms. There are no FAP levels. Whom?
+* Ignacio: determining Alfvén surface radius.
+
+AGENDA:
 
 - Decide standard procedure for future contributions to SPI section.
   - PRE168 Goffo (TOI-4438 b) URGENT
@@ -41,6 +89,8 @@ Roberto recap the last minutes
   - PRE162 Sanz-Forcada (TOI-2093 Neptune in HZ)????
   - PRE143 Pérez-Torres (Search for radio emission from sub-Alfvénic star-planet interaction)
   -
+- Deadline for Patrick's and Dani's draft to be included in list
+- Discussion on stacked periodograms
 
 
 
