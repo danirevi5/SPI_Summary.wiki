@@ -83,7 +83,7 @@ AGENDA:
 - Decide standard procedure for future contributions to SPI section.
   - PRE168 Goffo (TOI-4438 b) URGENT
   - PRE167 Mallorquín URGENT or Published
-  - PRE165 Murgas (Wolf 327b) URGENT
+  - PRE165 Murgas (Wolf 327b) URGENT ASK JOSE
   - PRE164 von Stauffenberg (GJ 581)
   - PRE162 Sanz-Forcada (TOI-2093 Neptune in HZ)????
   - PRE143 Pérez-Torres (Search for radio emission from sub-Alfvénic star-planet interaction)
