@@ -92,6 +92,7 @@ AGENDA:
 - Discussion on stacked periodograms
 
 MEETING
+
 **Summary:**
 We have finally decided a standar procedure for future contributions to the SPI section. [Check here](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure) 
 Most of the analysis can be carried out in a matter of few days. For the most interesting systems a deeper analysis could be done.
