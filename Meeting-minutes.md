@@ -92,14 +92,14 @@ AGENDA:
 - Discussion on stacked periodograms
 
 MEETING
-Summary:
+**Summary:**
 We have finally decided a standar procedure for future contributions to the SPI section. [Check here](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure) 
 Most of the analysis can be carried out in a matter of few days. For the most interesting systems a deeper analysis could be done.
 If the system does not show any hint of SPI the plot that will accompany the section will be Patrick's plot. If there is something remarkable in the activity indicators then one or two more plots could be added (sub-epoch plot of Act.Ind. and rolling periodogram).
 
 We are looking for the next paper to which we can contribute and test our procedure.
 
-Action items:
+**Action items:**
 - [Patrick and Dani - 14 Dec]: Have a draft of their papers ready to be shared to the SCT by next CARMENES online meeting 14 Dec.
 - [Pedro ASAP] Ask Dai and Kuzuhara about the parameters of the systems they are publishing GJ 4256 and GJ 12.
 - [Dani ASAP] Ask José about the status of Mallorquin's AU Mic paper.
