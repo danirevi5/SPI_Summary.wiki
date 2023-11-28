@@ -94,14 +94,18 @@ AGENDA:
 MEETING
 
 **Summary:**
-We have finally decided a standar procedure for future contributions to the SPI section. [Check here](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure) 
+- We have finally decided a standar procedure for future contributions to the SPI section. [Check here](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure) 
 Most of the analysis can be carried out in a matter of few days. For the most interesting systems a deeper analysis could be done.
 If the system does not show any hint of SPI the plot that will accompany the section will be Patrick's plot. If there is something remarkable in the activity indicators then one or two more plots could be added (sub-epoch plot of Act.Ind. and rolling periodogram).
+- 'AND' version (i.e. multiplication) can show very clear peaks, but they quickly vanish if some indicators do not show a peak at this frequency. 'OR' version (i.e. addition) is more suitable for our work, although it is more noisy in general.
+- Sampling effects can lead to very strong peaks (e.g. Barnard's star) or oddly shaped peridograms (e.g. AD Leo). 
 
 We are looking for the next paper to which we can contribute and test our procedure.
 
 **Action items:**
 - [Patrick and Dani - 14 Dec]: Have a draft of their papers ready to be shared to the SCT by next CARMENES online meeting 14 Dec.
+- [Patrick]:  For now, identify highest N peaks in 'OR' version of chromospheric indicators and check if they appear in 'OR' version of photospheric indicators. We would like to find a sample of stars with chromospheric signals that have no photospheric counterpart.
+
 - [Pedro ASAP] Ask Dai and Kuzuhara about the parameters of the systems they are publishing GJ 4256 and GJ 12.
 - [Dani ASAP] Ask José about the status of Mallorquin's AU Mic paper.
 
