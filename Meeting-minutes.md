@@ -110,3 +110,26 @@ We are looking for the next paper to which we can contribute and test our proced
 - [Dani ASAP] Ask José about the status of Mallorquin's AU Mic paper.
 
 </details>
+
+***
+
+<details>
+<summary><b>13/12/2023</font></b></summary>
+
+Meeting before Christmas
+
+- Review SPI section from Murgas et al paper.
+  - Pedro proposes possible contributions from our side.
+  - TOP PRIORITY: See what do we have and if we can contribute to Mallroquin's paper (To be submitted next weeks)
+
+- Pedro would like to see, at some point, a skeleton of the steps and analysis of AU Mic. To see if we can do it, or who can.
+
+Action items:
+
+[Pedro - By next week]: Decide if GJ 436 paper belong to CARMENES series.
+
+
+
+
+
+</details>
