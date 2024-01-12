@@ -4,6 +4,9 @@ Welcome to the SPI_Summary wiki!<br>
 <b><h2>[Standard SPI contribution procedure](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure)</font></h2></b> 
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
+* 12/01/2024
+  >- Added 6 new target to S5 (+25% new objects), TOI-1855b, TOI-3894b, TOI-3919b, TOI-4153b, TOI-5232b and TOI-5301.
+
 * 19/10/2023
   >- Added new target to S5, TOI 2015 b: [TOI 2015 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b)
 
