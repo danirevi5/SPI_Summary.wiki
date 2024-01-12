@@ -87,6 +87,12 @@ Tabla definitiva:
 <table id="alter2">
 <tr><th>Sample 5 <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr> 
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1855b">TOI-1855 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3984-b">TOI-3894 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3919-b">TOI-3919 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4153-b">TOI-4153 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5232-b">TOI-5232 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5301-b">TOI-5301 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4680-b">TOI-4680 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4201-b">TOI-4201 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5344-b">TOI-5344 b</a></td></tr>
