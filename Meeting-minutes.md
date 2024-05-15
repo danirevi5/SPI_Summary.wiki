@@ -1,6 +1,24 @@
 <b><h1>Meeting minutes</h1></b>
 
 <details>
+<summary><b>14/05/2024</font></b></summary>
+
+- Send the data so you can play around with it -> [ALL]
+
+- Check if there are more APT observations -> [Crsitina]
+
+- Check if NARVAL has started observing GJ 436 -> [Pedro]
+
+- Start working on simulations trying to find what combination of periods and sampling can explain the peaks [Dani, ALL?]
+    - I will start a Jupyter notebook whit this analysis so you can see all the steps I take.
+
+- Overplot the spectra in the CaII IRTa region -> [Dani]
+
+</details>
+
+***
+
+<details>
 <summary><b>16/10/2023</font></b></summary>
 
 Roberto recap the last minutes
