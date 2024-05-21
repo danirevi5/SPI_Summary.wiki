@@ -14,6 +14,8 @@
 
 - Overplot the spectra in the CaII IRTa region -> [Dani]
 
+- Try Gaussian Processes -> [Rafa,Lev]
+
 </details>
 
 ***
