@@ -1,6 +1,6 @@
 <b><h1>Meeting minutes</h1></b>
 
-<details>
+
 <summary><b>14/05/2024</font></b></summary>
 
 - Send the data so you can play around with it -> [ALL]
@@ -16,7 +16,6 @@
 
 - Try Gaussian Processes -> [Rafa,Lev]
 
-</details>
 
 ***
 
