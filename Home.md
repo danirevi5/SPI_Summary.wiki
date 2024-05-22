@@ -105,6 +105,10 @@ Tabla definitiva:
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-620-b">TOI-620 b (J09286-121)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-3884-b">TOI-3884 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b">TOI-2015 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-782b">TOI-782 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-1448b">TOI-1448 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2120b">TOI-2120 b</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-2406b">TOI-2406 b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-3470-b">GJ 3470 b (J0759+153)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-1214b">GJ 1214 b (J17153+049)</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/GJ-436-b">GJ 436 b (J11421+267)</a></td></tr>
