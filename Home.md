@@ -5,6 +5,10 @@ Welcome to the SPI_Summary wiki!<br>
 <details>
 <summary>`<b><h1> Edits / NEWS</font></h1></b>  (CLICK ME)</summary>
 
+* 04/09/2024
+  >- Added new target to S5, TOI 5688 A b: [TOI 5688 A b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-5688)
+
+
 * 19/10/2023
   >- Added new target to S5, TOI 2015 b: [TOI 2015 b](https://github.com/danirevi5/SPI_Summary/wiki/TOI-2015b)
 
