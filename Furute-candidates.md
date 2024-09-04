@@ -1,0 +1,1 @@
+**Southern hemisphere** -> "TOI-2379 b and TOI-2384 b: two super-Jupiter mass planets transiting low-mass host stars": https://arxiv.org/pdf/2409.01239
