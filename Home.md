@@ -1,5 +1,6 @@
 Welcome to the SPI_Summary wiki!<br>
 
+<b><h2>[Other future candidates](https://github.com/danirevi5/SPI_Summary/wiki/Furute-candidates)</font></h2></b> 
 <b><h2>[Meeting minutes](https://github.com/danirevi5/SPI_Summary/wiki/Meeting-minutes)</font></h2></b> 
 <b><h2>[Standard SPI contribution procedure](https://github.com/danirevi5/SPI_Summary/wiki/Standard-SPI-contribution-procedure)</font></h2></b> 
 <details>
