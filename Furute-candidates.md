@@ -1,3 +1,5 @@
 **Southern hemisphere** -> "TOI-2379 b and TOI-2384 b: two super-Jupiter mass planets transiting low-mass host stars": https://arxiv.org/pdf/2409.01239
 
 **6d orbit with S-index around a G star**: https://arxiv.org/pdf/2409.18129
+
+**TOI-2458 b: A mini-Neptune around a F star**:https://arxiv.org/pdf/2409.17532
