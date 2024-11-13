@@ -5,3 +5,5 @@
 **TOI-2458 b: A mini-Neptune around a F star**:https://arxiv.org/pdf/2409.17532
 
 **Detection of faculae in the transit and transmission spectrum of WASP-69b**  :https://arxiv.org/pdf/2410.18663
+
+**Closest Hot-jupiter to it's star** :https://arxiv.org/pdf/2411.07797
