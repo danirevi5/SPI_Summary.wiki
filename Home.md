@@ -93,6 +93,8 @@ Tabla definitiva:
 <table id="alter2">
 <tr><th>Sample 5 <br> Transiting close planets <br> Rp >0.2 Rj, Porb<6 d and d <100 pc</th></tr>
 <tr><th> a </th></tr> 
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-6303">TOI-6303</a></td></tr>
+<tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-6330">TOI-6330</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-6838Ab">TOI-6838Ab</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-5688">TOI-5688 A b</a></td></tr>
 <tr><td><a href="https://github.com/danirevi5/SPI_Summary/wiki/TOI-4860-b">TOI-4860 b</a></td></tr>
