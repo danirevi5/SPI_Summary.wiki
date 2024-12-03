@@ -7,3 +7,4 @@
 **Detection of faculae in the transit and transmission spectrum of WASP-69b**  :https://arxiv.org/pdf/2410.18663
 
 **Closest Hot-jupiter to it's star** :https://arxiv.org/pdf/2411.07797
+** he GAPS Programme at TNG. LXV. Precise density measurement of TOI-1430 b, a young planet with an evaporating atmosphere - Astrophysics Data System**:https://arxiv.org/pdf/2411.12795
