@@ -9,3 +9,6 @@
 **Closest Hot-jupiter to it's star** :https://arxiv.org/pdf/2411.07797
 
 **The GAPS Programme at TNG. LXV. Precise density measurement of TOI-1430 b, a young planet with an evaporating atmosphere - Astrophysics Data System** :https://arxiv.org/pdf/2411.12795
+
+**Three Warm Jupiters orbiting TOI-6628, TOI-3837, TOI-5027 and one
+sub-Saturn orbiting TOI-2328**:https://arxiv.org/pdf/2412.02069
